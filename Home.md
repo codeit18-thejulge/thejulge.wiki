@@ -52,13 +52,6 @@
       <td><span style="background-color: #cc0000; color: white; padding: 2px 5px; border-radius: 4px; font-size: 12px;">ISFJ</span></td>
       <td><span style="background-color: #cc0000; color: white; padding: 2px 5px; border-radius: 4px; font-size: 12px;">ENTP</span></td>
     </tr>
-    <tr>
-      <td>FE</td>
-      <td>FE</td>
-      <td>FE</td>
-      <td>FE</td>
-      <td>FE</td>
-    </tr>
   </tbody>
 </table>
 </div>
