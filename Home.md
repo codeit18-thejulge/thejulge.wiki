@@ -1,5 +1,5 @@
 <div align="center">
-<h1>신개념 알바 매칭 플랫폼 더줄게(The Julge)</h1>
+<h1>알바 매칭의 새로운 기준, 더줄게(The Julge)</h1>
 
 <br/>
 <br/>
