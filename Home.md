@@ -1,4 +1,13 @@
+
+
+
 <div align="center">
+
+<img width="1043" height="515" alt="스크린샷 2025-10-19 오후 8 48 28" src="https://github.com/user-attachments/assets/b5181a5c-8aad-4e74-97b3-b01a5567ad5c" />
+
+
+***
+
 <h1>알바 매칭의 새로운 기준, 더줄게(The Julge)</h1>
 
 <br/>
