@@ -68,7 +68,7 @@
     </tr>
     <tr>
       <td><span style="background-color: #55aa55; color: white; padding: 2px 5px; border-radius: 4px; font-size: 12px;">ESTP</span></td>
-      <td><span style="background-color: #800080; color: white; padding: 2px 5px; border-radius: 4px; font-size: 12px;"></span></td>
+      <td><span style="background-color: #800080; color: white; padding: 2px 5px; border-radius: 4px; font-size: 12px;">ENFP</span></td>
       <td><span style="background-color: #b055b0; color: white; padding: 2px 5px; border-radius: 4px; font-size: 12px;">INTP</span></td>
       <td><span style="background-color: #cc0000; color: white; padding: 2px 5px; border-radius: 4px; font-size: 12px;">ISFJ</span></td>
       <td><span style="background-color: #cc0000; color: white; padding: 2px 5px; border-radius: 4px; font-size: 12px;">ENTP</span></td>
