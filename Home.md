@@ -63,6 +63,8 @@
 </table>
 </div>
 
+<h2>💼 데일리 스크럼</h2>
+<span>✔ **실시간 소통 및 체계적인 기록:** **Discord**를 통해 매일 진행 상황을 즉시 공유하고, 논의된 내용은 **Notion**에 문서화하여 언제든 다시 확인할 수 있도록 기록을 관리했습니다.</span>
 
-노션공유
+### 노션공유
 https://www.notion.so/the-julge-26ad6182194f80708b5df3e376bfadc6?source=copy_link
