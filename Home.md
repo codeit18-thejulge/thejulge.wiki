@@ -1,8 +1,12 @@
-<div align="center">
 <h1>신개념 알바 매칭 플랫폼 더줄게(The Julge)</h1>
 <h2>⭐️프로젝트소개</h2>
-***thejulge***는 사장님에게는 빠르게 인력충원을 해주고,
-알바생에게는 짧은 시간 동안 더 높은 시급을 벌어가게 해주는 윈윈 ***알바매칭 플랫폼***입니다.
+</div>
+
+**thejulge**는 사장님에게는 빠르게 인력충원을 해주고,</p>
+알바생에게는 짧은 시간 동안 더 높은 시급을 벌어가게 해주는 윈윈 **알바매칭 플랫폼**입니다.
+
+<div align="center">
+
 ***
 <h2>⚡️주요기능</h2>
 
@@ -16,8 +20,48 @@
 플랫폼을 이용하는 목표 사용자를 고려하여 최적화된 사용자 경험을 제공.
 
 <h2>👤팀원소개</h2>
-* 팀장
-오세진
-
+<table style="width: 100%; text-align: center;">
+  <thead>
+    <tr>
+      <th>팀장</th>
+      <th>팀원</th>
+      <th>팀원</th>
+      <th>팀원</th>
+      <th>팀원</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>🍊</td>
+      <td>🍊</td>
+      <td>🍊</td>
+      <td>🍊</td>
+      <td>🐯</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/sejin5">오세진</a></td>
+      <td><a href="https://github.com/SanginJeong">정상인</a></td>
+      <td><a href="https://github.com/hyunhwa21">김현화</a></td>
+      <td><a href="https://github.com/minyoung1101">권민영</a></td>
+      <td><a href="https://github.com/leohan6540">한장희</a></td>
+    </tr>
+    <tr>
+      <td><span style="background-color: #55aa55; color: white; padding: 2px 5px; border-radius: 4px; font-size: 12px;">ESTP</span></td>
+      <td><span style="background-color: #800080; color: white; padding: 2px 5px; border-radius: 4px; font-size: 12px;"></span></td>
+      <td><span style="background-color: #b055b0; color: white; padding: 2px 5px; border-radius: 4px; font-size: 12px;">INTP</span></td>
+      <td><span style="background-color: #cc0000; color: white; padding: 2px 5px; border-radius: 4px; font-size: 12px;">ISFJ</span></td>
+      <td><span style="background-color: #cc0000; color: white; padding: 2px 5px; border-radius: 4px; font-size: 12px;">ENTP</span></td>
+    </tr>
+    <tr>
+      <td>FE</td>
+      <td>FE</td>
+      <td>FE</td>
+      <td>FE</td>
+      <td>FE</td>
+    </tr>
+  </tbody>
+</table>
 </div>
+
+
 
