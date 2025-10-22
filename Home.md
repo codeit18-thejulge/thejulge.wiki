@@ -3,7 +3,8 @@
 
 <div align="center">
 
-<img width="1142" height="686" alt="스크린샷 2025-10-19 오후 8 51 12" src="https://github.com/user-attachments/assets/e58eeedf-e5ee-4e88-8966-f46a9324248a" />
+<img width="1423" height="493" alt="스크린샷 2025-10-22 오후 6 03 41" src="https://github.com/user-attachments/assets/be9b52b8-13dc-470b-8644-c596bfed0792" />
+
 
 
 
